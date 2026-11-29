@@ -42,8 +42,8 @@ namespace Sandbox
 
             int totlaQuantity = product1.GetQuantityInStock() + product2.GetQuantityInStock() + product3.GetQuantityInStock();
 
-            product1.CalculateTax();
-            product2.CalculateTax();
+            product1.CalculateTax(9.2);
+            product2.CalculateTax(4.5);
             product3.CalculateTax();
 
             Console.WriteLine("Product ID: " + product1.GetProductID());
