@@ -9,13 +9,14 @@ namespace Sandbox
             const string developerName = "John";
 
             Product product1 = new Product();
-            Product.TotalNoProducts++;
+            Product.SetTotalNoOfProduct(Product.GetTotalNoOfProduct() + 1);
 
             Product product2 = new Product();
-            Product.TotalNoProducts++;
+            Product.SetTotalNoOfProduct(Product.GetTotalNoOfProduct() + 1);
+
 
             Product product3 = new Product();
-            Product.TotalNoProducts++;
+            Product.SetTotalNoOfProduct(Product.GetTotalNoOfProduct() + 1);
 
             product1.SetProductID(1001);
             product1.SetProductName("Mobile");
@@ -54,7 +55,7 @@ namespace Sandbox
 
             Console.WriteLine("");
             Console.WriteLine("Total Quantity: " + totlaQuantity);
-            Console.WriteLine("Total num of products: " + Product.TotalNoProducts);
+            Console.WriteLine("Total num of products: " + Product.GetTotalNoOfProduct());
             Console.WriteLine("Category of products: " + Product.CategoryName);
         }
     }
